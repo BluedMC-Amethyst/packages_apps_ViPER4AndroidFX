@@ -1,5 +1,12 @@
 ## ViPER4Android FX
 
+App: [likelikeslike/ViPER4Android](https://github.com/likelikeslike/ViPER4Android) 2.1.2
+(`com.llsl.viper4android`), installed as a privileged system-ext app with
+`MODIFY_AUDIO_ROUTING` so per-app mode works without root.
+Driver: [likelikeslike/ViPERFX_RE](https://github.com/likelikeslike/ViPERFX_RE) v2.1.2,
+legacy (non-AIDL) effect library. Devices with the AIDL audio effect HAL need the
+`ViPER4Android-RE-AIDL` library instead.
+
 Integrate V4A by completing these three steps:
 
 1.  **Build System:** Add the config to **`device.mk`**:

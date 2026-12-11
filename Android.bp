@@ -8,6 +8,15 @@ android_app_import {
         enabled: false,
     },
     overrides: ["AudioFX", "MusicFX"],
+    privileged: true,
+    required: ["privapp-permissions-viper4android.xml"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-viper4android.xml",
+    src: "system-ext/etc/permissions/privapp-permissions-viper4android.xml",
+    sub_dir: "permissions",
     system_ext_specific: true,
 }
 
